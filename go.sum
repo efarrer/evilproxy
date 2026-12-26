@@ -1,2 +1,4 @@
 github.com/efarrer/gofutures v0.0.0-20140117232330-2f835b537bab h1:iuZvJd4YrtHZYxmEeKwIgSXODvD4vKkw8rhLG0DwR00=
 github.com/efarrer/gofutures v0.0.0-20140117232330-2f835b537bab/go.mod h1:WsncjrufBdVyYq3w5nTOIiCdi7OAFqBUE5J6q5GgyxY=
+github.com/efarrer/gofutures v0.0.1 h1:mZT9f6Exa0KfX3sV0bc+xEYguDSVRpRckDb1mGIUdP0=
+github.com/efarrer/gofutures v0.0.1/go.mod h1:klx0S3T9p+3PEuld73xhg9IhFi1YoOinXapbph3FJlc=
